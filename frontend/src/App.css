@@ -1,0 +1,17 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.home-hero-shell {
+  position: relative;
+  background:
+    radial-gradient(circle at 18% 20%, rgba(56, 189, 248, 0.22), transparent 45%),
+    radial-gradient(circle at 82% 15%, rgba(37, 99, 235, 0.28), transparent 42%),
+    linear-gradient(180deg, #0b132b 0%, #0f172a 100%);
+  overflow-x: clip;
+}

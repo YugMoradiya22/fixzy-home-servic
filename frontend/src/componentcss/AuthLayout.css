@@ -1,0 +1,532 @@
+/* Unified Fixzy Authentication Layout (Customer, Staff, Admin) */
+.fixzy-auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px 20px;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(56, 189, 248, 0.2), transparent 42%),
+    radial-gradient(circle at 85% 80%, rgba(37, 99, 235, 0.25), transparent 45%),
+    linear-gradient(160deg, #0b132b 0%, #0f172a 100%);
+  font-family: 'Plus Jakarta Sans', 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.fixzy-auth-card {
+  width: 100%;
+  max-width: 1040px;
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.25fr);
+  background: #ffffff;
+  border-radius: 26px;
+  overflow: hidden;
+  box-shadow: 0 30px 75px rgba(2, 6, 23, 0.55);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+}
+
+.fixzy-auth-card.is-compact {
+  max-width: 900px;
+}
+
+/* Left Branding Aside */
+.fixzy-auth-aside {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 36px 32px;
+  color: #ffffff;
+  background:
+    radial-gradient(circle at 85% 15%, rgba(56, 189, 248, 0.28), transparent 48%),
+    linear-gradient(165deg, #1e3a8a 0%, #0f172a 100%);
+}
+
+.fixzy-auth-aside.is-staff {
+  background:
+    radial-gradient(circle at 85% 15%, rgba(16, 185, 129, 0.24), transparent 48%),
+    linear-gradient(165deg, #0f766e 0%, #0f172a 100%);
+}
+
+.fixzy-auth-aside.is-admin {
+  background:
+    radial-gradient(circle at 85% 15%, rgba(245, 158, 11, 0.22), transparent 48%),
+    linear-gradient(165deg, #312e81 0%, #0f172a 100%);
+}
+
+.fixzy-auth-top-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.fixzy-auth-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.fixzy-auth-brand-mark {
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  color: #ffffff;
+  font-size: 1rem;
+}
+
+.fixzy-auth-home-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #e2e8f0;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.fixzy-auth-home-link:hover {
+  background: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+}
+
+.fixzy-auth-role-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  color: #e0f2fe;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.fixzy-auth-aside h2 {
+  font-size: 1.75rem;
+  font-weight: 800;
+  line-height: 1.25;
+  margin: 0 0 12px;
+  color: #ffffff;
+}
+
+.fixzy-auth-aside-copy {
+  font-size: 0.94rem;
+  line-height: 1.65;
+  color: #cbd5e1;
+  margin: 0 0 26px;
+}
+
+.fixzy-auth-perks {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.fixzy-auth-perks li {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-size: 0.9rem;
+  color: #f1f5f9;
+}
+
+.fixzy-auth-perks i {
+  width: 26px;
+  height: 26px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.14);
+  color: #7dd3fc;
+  font-size: 0.8rem;
+  flex-shrink: 0;
+}
+
+.fixzy-auth-switcher {
+  margin-top: 32px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.fixzy-auth-switcher-label {
+  display: block;
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #94a3b8;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.fixzy-auth-portal-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.fixzy-auth-portal-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 9px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #e2e8f0;
+  text-decoration: none;
+  font-size: 0.82rem;
+  font-weight: 600;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.fixzy-auth-portal-links a:hover,
+.fixzy-auth-portal-links a.is-active {
+  background: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+}
+
+/* Right Form Panel */
+.fixzy-auth-main {
+  padding: 36px 38px;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.fixzy-auth-mobile-bar {
+  display: none;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.fixzy-auth-mobile-bar a {
+  color: #2563eb;
+  text-decoration: none;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.fixzy-auth-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  padding: 5px;
+  background: #f1f5f9;
+  border-radius: 12px;
+  margin-bottom: 24px;
+}
+
+.fixzy-auth-tab {
+  border: none;
+  background: transparent;
+  padding: 10px 14px;
+  border-radius: 9px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #64748b;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.fixzy-auth-tab.is-active {
+  background: #ffffff;
+  color: #0f172a;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
+}
+
+.fixzy-auth-heading h1 {
+  font-size: 1.65rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 6px;
+  letter-spacing: -0.02em;
+}
+
+.fixzy-auth-heading p {
+  font-size: 0.93rem;
+  color: #64748b;
+  margin: 0 0 22px;
+}
+
+.fixzy-auth-alert {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.fixzy-auth-alert.is-error {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+}
+
+.fixzy-auth-alert.is-success {
+  background: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  color: #047857;
+}
+
+.fixzy-auth-alert.is-info {
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  color: #1d4ed8;
+}
+
+.fixzy-auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+}
+
+.fixzy-auth-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 14px;
+}
+
+.fixzy-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.fixzy-field label {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: #334155;
+  margin: 0;
+}
+
+.fixzy-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+
+.fixzy-input-icon {
+  position: absolute;
+  left: 14px;
+  color: #94a3b8;
+  font-size: 0.92rem;
+  pointer-events: none;
+}
+
+.fixzy-input-wrap input {
+  width: 100%;
+  min-width: 0;
+  padding: 11px 14px 11px 40px;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 12px;
+  background: #f8fafc;
+  color: #0f172a;
+  font-size: 0.94rem;
+  outline: none;
+  transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.fixzy-input-wrap input.has-toggle {
+  padding-right: 42px;
+}
+
+.fixzy-input-wrap input::placeholder {
+  color: #94a3b8;
+}
+
+.fixzy-input-wrap input:focus {
+  background: #ffffff;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+}
+
+.fixzy-eye-btn {
+  position: absolute;
+  right: 10px;
+  border: none;
+  background: transparent;
+  color: #64748b;
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.fixzy-eye-btn:hover {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+.fixzy-file-picker {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 14px;
+  border: 1.5px dashed #cbd5e1;
+  border-radius: 12px;
+  background: #f8fafc;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.fixzy-file-picker:hover {
+  border-color: #2563eb;
+  background: #eff6ff;
+}
+
+.fixzy-file-picker input {
+  display: none;
+}
+
+.fixzy-file-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.88rem;
+  color: #475569;
+  overflow: hidden;
+}
+
+.fixzy-file-info span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.fixzy-file-badge {
+  flex-shrink: 0;
+  padding: 5px 11px;
+  border-radius: 8px;
+  background: #dbeafe;
+  color: #1d4ed8;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.fixzy-auth-submit {
+  margin-top: 6px;
+  width: 100%;
+  padding: 13px 20px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  color: #ffffff;
+  font-size: 0.98rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: 0 10px 24px rgba(37, 99, 235, 0.3);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+}
+
+.fixzy-auth-submit:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 30px rgba(37, 99, 235, 0.38);
+}
+
+.fixzy-auth-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.fixzy-auth-submit.is-staff {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  box-shadow: 0 10px 24px rgba(16, 185, 129, 0.28);
+}
+
+.fixzy-auth-submit.is-admin {
+  background: linear-gradient(135deg, #4f46e5 0%, #3730a3 100%);
+  box-shadow: 0 10px 24px rgba(79, 70, 229, 0.28);
+}
+
+.fixzy-auth-footer-note {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+.fixzy-auth-footer-note button {
+  border: none;
+  background: transparent;
+  color: #2563eb;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0 4px;
+}
+
+.fixzy-auth-footer-note button:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 860px) {
+  .fixzy-auth-card {
+    grid-template-columns: 1fr;
+    max-width: 520px;
+  }
+
+  .fixzy-auth-aside {
+    display: none;
+  }
+
+  .fixzy-auth-mobile-bar {
+    display: flex;
+  }
+
+  .fixzy-auth-main {
+    padding: 28px 24px;
+  }
+}
+
+@media (max-width: 540px) {
+  .fixzy-auth-page {
+    padding: 16px 12px;
+  }
+
+  .fixzy-auth-main {
+    padding: 24px 18px;
+  }
+
+  .fixzy-auth-row {
+    grid-template-columns: 1fr;
+  }
+}

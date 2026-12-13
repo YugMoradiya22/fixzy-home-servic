@@ -1,0 +1,410 @@
+/* Fixzy Hero Section */
+.fixzy-hero {
+  position: relative;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 56px 24px 88px;
+  color: #ffffff;
+}
+
+.fixzy-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+  align-items: center;
+  gap: 52px;
+}
+
+.fixzy-hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: rgba(56, 189, 248, 0.14);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  color: #7dd3fc;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  margin-bottom: 22px;
+}
+
+.fixzy-hero-copy h1 {
+  font-size: clamp(2.35rem, 4.4vw, 3.75rem);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+  margin: 0 0 20px;
+  color: #ffffff;
+}
+
+.fixzy-hero-highlight {
+  background: linear-gradient(135deg, #60a5fa 0%, #38bdf8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.fixzy-hero-tagline {
+  font-size: 1.15rem;
+  line-height: 1.65;
+  color: #cbd5e1;
+  margin: 0 0 32px;
+  max-width: 580px;
+}
+
+.fixzy-hero-tagline strong {
+  color: #f8fafc;
+  font-weight: 600;
+}
+
+.fixzy-hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 42px;
+}
+
+.fixzy-btn-primary,
+.fixzy-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px 30px;
+  border-radius: 14px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, background-color 0.22s ease;
+}
+
+.fixzy-btn-primary {
+  border: none;
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  color: #ffffff;
+  box-shadow: 0 12px 28px rgba(37, 99, 235, 0.42);
+}
+
+.fixzy-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 34px rgba(37, 99, 235, 0.55);
+}
+
+.fixzy-btn-secondary {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(226, 232, 240, 0.28);
+  color: #ffffff;
+  backdrop-filter: blur(8px);
+}
+
+.fixzy-btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.16);
+  transform: translateY(-2px);
+}
+
+.fixzy-hero-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  padding-top: 26px;
+  border-top: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.fixzy-stat-item strong {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+}
+
+.fixzy-stat-item span {
+  font-size: 0.86rem;
+  color: #94a3b8;
+}
+
+/* Right Showcase Card */
+.fixzy-hero-visual {
+  position: relative;
+}
+
+.fixzy-visual-frame {
+  position: relative;
+  border-radius: 26px;
+  overflow: hidden;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  box-shadow: 0 30px 70px rgba(2, 6, 23, 0.55);
+  background: #1e293b;
+  aspect-ratio: 4 / 3.7;
+}
+
+.fixzy-visual-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 25%;
+  display: block;
+}
+
+.fixzy-visual-frame::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.08) 40%, rgba(15, 23, 42, 0.72) 100%);
+  pointer-events: none;
+}
+
+.fixzy-floating-card {
+  position: absolute;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 18px;
+  border-radius: 16px;
+  background: rgba(15, 23, 42, 0.86);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  box-shadow: 0 18px 36px rgba(2, 6, 23, 0.4);
+  color: #ffffff;
+}
+
+.fixzy-floating-card--top {
+  top: 22px;
+  right: -18px;
+}
+
+.fixzy-floating-card--bottom {
+  bottom: 22px;
+  left: -18px;
+}
+
+.fixzy-floating-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.05rem;
+  flex-shrink: 0;
+}
+
+.fixzy-floating-icon.is-blue {
+  background: rgba(59, 130, 246, 0.22);
+  color: #60a5fa;
+}
+
+.fixzy-floating-icon.is-amber {
+  background: rgba(245, 158, 11, 0.22);
+  color: #fbbf24;
+}
+
+.fixzy-floating-card strong {
+  display: block;
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
+.fixzy-floating-card span {
+  display: block;
+  font-size: 0.78rem;
+  color: #cbd5e1;
+}
+
+@media (max-width: 960px) {
+  .fixzy-hero {
+    padding: 36px 20px 64px;
+  }
+
+  .fixzy-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .fixzy-floating-card--top {
+    right: 12px;
+  }
+
+  .fixzy-floating-card--bottom {
+    left: 12px;
+  }
+}
+
+@media (max-width: 576px) {
+  .fixzy-hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .fixzy-hero-stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .fixzy-stat-item strong {
+    font-size: 1.2rem;
+  }
+
+  .fixzy-floating-card {
+    padding: 10px 12px;
+  }
+}
+
+/* Sign-In Required Notification Modal */
+.fixzy-notice-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1500;
+  background: rgba(2, 6, 23, 0.65);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  animation: fixzyNoticeFade 0.18s ease-out;
+}
+
+@keyframes fixzyNoticeFade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.fixzy-notice-modal {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  background: #ffffff;
+  color: #0f172a;
+  border-radius: 24px;
+  padding: 32px 28px 26px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 28px 70px rgba(2, 6, 23, 0.42);
+  text-align: center;
+  animation: fixzyNoticePop 0.22s ease-out;
+}
+
+@keyframes fixzyNoticePop {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.fixzy-notice-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  border: none;
+  background: #f1f5f9;
+  color: #475569;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.fixzy-notice-close:hover {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+.fixzy-notice-icon {
+  width: 62px;
+  height: 62px;
+  margin: 0 auto 18px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+  border: 1px solid #bfdbfe;
+  color: #2563eb;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 24px rgba(37, 99, 235, 0.16);
+}
+
+.fixzy-notice-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.fixzy-notice-modal h3 {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 8px;
+  letter-spacing: -0.02em;
+}
+
+.fixzy-notice-modal p {
+  font-size: 0.96rem;
+  color: #475569;
+  line-height: 1.6;
+  margin: 0 0 24px;
+}
+
+.fixzy-notice-actions {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 12px;
+}
+
+.fixzy-notice-cancel {
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.fixzy-notice-cancel:hover {
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+.fixzy-notice-confirm {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  color: #ffffff;
+  font-size: 0.92rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 10px 22px rgba(37, 99, 235, 0.3);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.fixzy-notice-confirm:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 28px rgba(37, 99, 235, 0.4);
+}

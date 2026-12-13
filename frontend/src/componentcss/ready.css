@@ -1,0 +1,67 @@
+/* Fixzy Call To Action Section */
+.fixzy-cta-wrapper {
+  background: #ffffff;
+  padding: 72px 24px;
+}
+
+.fixzy-cta-banner {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 60px 40px;
+  border-radius: 28px;
+  background:
+    radial-gradient(circle at 85% 20%, rgba(56, 189, 248, 0.28), transparent 45%),
+    linear-gradient(135deg, #0f172a 0%, #1e3a8a 55%, #2563eb 100%);
+  color: #ffffff;
+  text-align: center;
+  box-shadow: 0 24px 54px rgba(15, 23, 42, 0.18);
+}
+
+.fixzy-cta-banner h2 {
+  font-size: clamp(1.85rem, 3.2vw, 2.5rem);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  margin: 0 0 14px;
+  color: #ffffff;
+}
+
+.fixzy-cta-banner p {
+  font-size: 1.08rem;
+  color: #dbeafe;
+  max-width: 600px;
+  margin: 0 auto 30px;
+  line-height: 1.6;
+}
+
+.fixzy-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 34px;
+  border: none;
+  border-radius: 14px;
+  background: #ffffff;
+  color: #1d4ed8;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.25);
+  transition: transform 0.22s ease, box-shadow 0.22s ease, background-color 0.22s ease;
+}
+
+.fixzy-cta-btn:hover {
+  background: #f8fafc;
+  transform: translateY(-2px);
+  box-shadow: 0 16px 34px rgba(15, 23, 42, 0.34);
+}
+
+@media (max-width: 768px) {
+  .fixzy-cta-wrapper {
+    padding: 52px 16px;
+  }
+
+  .fixzy-cta-banner {
+    padding: 44px 24px;
+    border-radius: 22px;
+  }
+}

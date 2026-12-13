@@ -1,0 +1,98 @@
+/* Fixzy How It Works Section */
+.fixzy-how-section {
+  background: #ffffff;
+  padding: 88px 24px;
+  color: #0f172a;
+}
+
+.fixzy-how-inner {
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.fixzy-steps-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.fixzy-step-card {
+  position: relative;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 22px;
+  padding: 34px 28px;
+  text-align: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.fixzy-step-card:hover {
+  transform: translateY(-6px);
+  background: #ffffff;
+  border-color: #bfdbfe;
+  box-shadow: 0 18px 36px rgba(15, 23, 42, 0.08);
+}
+
+.fixzy-step-number {
+  position: absolute;
+  top: 20px;
+  right: 22px;
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: #2563eb;
+  background: #dbeafe;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.fixzy-step-icon {
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 22px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #3b82f6 0%, #0ea5e9 100%);
+  color: #ffffff;
+  font-size: 1.6rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 12px 24px rgba(37, 99, 235, 0.26);
+  transition: transform 0.25s ease;
+}
+
+.fixzy-step-card:hover .fixzy-step-icon {
+  transform: scale(1.07);
+}
+
+.fixzy-step-card h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 10px;
+}
+
+.fixzy-step-card p {
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: #475569;
+  margin: 0;
+}
+
+.fixzy-how-cta {
+  text-align: center;
+  margin-top: 48px;
+}
+
+@media (max-width: 900px) {
+  .fixzy-steps-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .fixzy-how-section {
+    padding: 64px 16px;
+  }
+}
