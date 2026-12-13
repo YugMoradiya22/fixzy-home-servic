@@ -26,17 +26,7 @@ function Admincheck() {
     setError("");
     setLoading(true);
 
-    const { email, password } = formData;
-
-    // Hardcoded admin fallback
-    if (email === "admin@gmail.com" && password === "admin123") {
-      localStorage.setItem("admin", JSON.stringify({ email }));
-      window.dispatchEvent(new Event("session-updated"));
-      const redirectPath = location.state?.from || "/admin";
-      navigate(redirectPath);
-      setLoading(false);
-      return;
-    }
+    const { email } = formData;
 
     try {
       const res = await axios.post(`${API_BASE_URL}/api/admin/login`, formData);
